@@ -1,0 +1,150 @@
+.pointer{
+  cursor: pointer;
+}
+.h1, .h1, h2, h3, h4, h5, h6, .h2, .h3, .h4, .h5, .h6 {
+  line-height: 1.5;
+}
+
+.table-header-bg>th,.table-header-bg>td{
+  background-color:#4B49AC !important;
+  border-color:#dee2e6 !important;
+}
+
+.btn-success{
+  background-color:#198754 !important;
+  color:#fff !important;
+}
+.btn-danger{
+  background-color:#dc3545 !important;
+  color:#fff !important;
+}
+.table-sm td, .table-sm th {
+  padding: 0.5rem 0.4rem !important;
+}
+
+table.rounded-top-4{
+  border-top-left-radius: 0.7rem !important;
+  border-top-right-radius: 0.7rem !important;
+}
+
+.modal-dialog-medium-size{
+  width: 80% !important;
+  max-width: 920px !important;
+}
+.modal-dialog-large-size{
+  width: 100% !important;
+  max-width: 1400px !important;
+}
+.form-control-sm{
+  min-height: 2.0rem;
+}
+.input-group-sm>.input-group-text{
+  font-size: 0.9rem;
+  color: #282f3a;
+}
+
+select.form-select{
+  border: 1px solid #CED4DA;
+  outline: none;
+  color: #000;
+}
+
+.menu-title {
+  color: #212529 !important;
+}
+.menu-title:hover {
+  color:  #e6e9ec !important;
+}
+.menu-icon{
+  color: #212529 !important;
+}
+.menu-icon:hover {
+  color:  #e6e9ec !important;
+}
+.sidebar_sub_active_class_divs_main.active .nav-link .menu-icon {
+  color: #e6e9ec !important;
+}
+
+.sidebar_sub_active_class_divs_main.active .nav-link .menu-title {
+  color: #e6e9ec !important;
+}
+.nav-profile{
+  color: #212529 !important;
+}
+.icon-menu{
+  color: #212529 !important;
+}
+.navbar .navbar-brand-wrapper .navbar-brand img{
+  height: 22px;
+}
+.btn.btn-sm{
+  border-radius: 12px;
+}
+
+.dashboard_main_item_select_all{
+  background-color: #e9e9e9;
+}
+.dashboard-table td,.dashboard-table th{
+  padding: 0.2rem 0.5rem !important;
+  /* border: 1px solid #a3a4a5 !important; */
+  text-align: center;
+  
+}
+.dashboard-table thead th{
+  padding: 0.5rem !important;
+  border-bottom: 1px solid #CED4DA !important;
+  font-size: 102% !important;
+  
+} 
+.btn-sm1{
+  border: 0;
+  background-color: transparent;
+  color: #4B49AC;
+  /* padding: 0.2rem 0.6rem !important; */
+  padding: 10px;
+}
+.graph_css{
+  padding-left: 280px;
+}
+.cursor-move { cursor: move; }
+.sortable-placeholder {
+  border: 2px dashed #aaa;
+  background: #f9f9f9;
+  height: 45px;
+  margin-bottom: 8px;
+}
+.bs-searchbox>input{
+  padding: 0.5rem 0.81rem
+}
+.bootstrap-select{
+  background-image: none;
+  padding-bottom: 0 !important;
+  padding-top: 0 !important;
+  padding-right: 0 !important;
+  padding-left: 0 !important;
+}
+.bs-placeholder{
+  padding-top: 0.6rem !important;
+  padding-bottom: 0.6rem !important;
+}
+.input-group-sm > .form-select{
+  padding-right: 1rem;
+}
+#sidebar{
+  position: fixed;
+}
+.main-panel{
+  margin-left: auto;
+  margin-top: auto;
+}
+/* .lbs5_search_form_outer{
+  position: fixed;
+} */
+/* Width in pixels  */
+.w-0p{width: 0px !important;}.w-5p{width: 5px !important;}.w-10p{width: 10px !important;}.w-15p{width: 15px !important;}.w-20p{width: 20px !important;}.w-25p{width: 25px !important;}.w-30p{width: 30px !important;}.w-35p{width: 35px !important;}.w-40p{width: 40px !important;}.w-45p{width: 45px !important;}.w-50p{width: 50px !important;}.w-55p{width: 55px !important;}.w-60p{width: 60px !important;}.w-65p{width: 65px !important;}.w-70p{width: 70px !important;}.w-75p{width: 75px !important;}.w-80p{width: 80px !important;}.w-85p{width: 85px !important;}.w-90p{width: 90px !important;}.w-95p{width: 95px !important;}.w-100p{width: 100px !important;}.w-105p{width: 105px !important;}.w-110p{width: 110px !important;}.w-115p{width: 115px !important;}.w-120p{width: 120px !important;}.w-125p{width: 125px !important;}.w-130p{width: 130px !important;}.w-135p{width: 135px !important;}.w-140p{width: 140px !important;}.w-145p{width: 145px !important;}.w-150p{width: 150px !important;}.w-155p{width: 155px !important;}.w-160p{width: 160px !important;}.w-165p{width: 165px !important;}.w-170p{width: 170px !important;}.w-175p{width: 175px !important;}.w-180p{width: 180px !important;}.w-185p{width: 185px !important;}.w-190p{width: 190px !important;}.w-195p{width: 195px !important;}.w-200p{width: 200px !important;}.w-205p{width: 205px !important;}.w-210p{width: 210px !important;}.w-215p{width: 215px !important;}.w-220p{width: 220px !important;}.w-225p{width: 225px !important;}.w-230p{width: 230px !important;}.w-235p{width: 235px !important;}.w-240p{width: 240px !important;}.w-245p{width: 245px !important;}.w-250p{width: 250px !important;}.w-255p{width: 255px !important;}.w-260p{width: 260px !important;}.w-265p{width: 265px !important;}.w-270p{width: 270px !important;}.w-275p{width: 275px !important;}.w-280p{width: 280px !important;}.w-285p{width: 285px !important;}.w-290p{width: 290px !important;}.w-295p{width: 295px !important;}.w-300p{width: 300px !important;}.w-305p{width: 305px !important;}.w-310p{width: 310px !important;}.w-315p{width: 315px !important;}.w-320p{width: 320px !important;}.w-325p{width: 325px !important;}.w-330p{width: 330px !important;}.w-335p{width: 335px !important;}.w-340p{width: 340px !important;}.w-345p{width: 345px !important;}.w-350p{width: 350px !important;}.w-355p{width: 355px !important;}.w-360p{width: 360px !important;}.w-365p{width: 365px !important;}.w-370p{width: 370px !important;}.w-375p{width: 375px !important;}.w-380p{width: 380px !important;}.w-385p{width: 385px !important;}.w-390p{width: 390px !important;}.w-395p{width: 395px !important;}.w-400p{width: 400px !important;}.w-405p{width: 405px !important;}.w-410p{width: 410px !important;}.w-415p{width: 415px !important;}.w-420p{width: 420px !important;}.w-425p{width: 425px !important;}.w-430p{width: 430px !important;}.w-435p{width: 435px !important;}.w-440p{width: 440px !important;}.w-445p{width: 445px !important;}.w-450p{width: 450px !important;}.w-455p{width: 455px !important;}.w-460p{width: 460px !important;}.w-465p{width: 465px !important;}.w-470p{width: 470px !important;}.w-475p{width: 475px !important;}.w-480p{width: 480px !important;}.w-485p{width: 485px !important;}.w-490p{width: 490px !important;}.w-495p{width: 495px !important;}.w-500p{width: 500px !important;}
+/* Width in percentage  */
+.w-p1{width: 1% !important;}.w-p2{width: 2% !important;}.w-p3{width: 3% !important;}.w-p4{width: 4% !important;}.w-p5{width: 5% !important;}.w-p6{width: 6% !important;}.w-p7{width: 7% !important;}.w-p8{width: 8% !important;}.w-p9{width: 9% !important;}.w-p10{width: 10% !important;}.w-p11{width: 11% !important;}.w-p12{width: 12% !important;}.w-p13{width: 13% !important;}.w-p14{width: 14% !important;}.w-p15{width: 15% !important;}.w-p16{width: 16% !important;}.w-p17{width: 17% !important;}.w-p18{width: 18% !important;}.w-p19{width: 19% !important;}.w-p20{width: 20% !important;}.w-p21{width: 21% !important;}.w-p22{width: 22% !important;}.w-p23{width: 23% !important;}.w-p24{width: 24% !important;}.w-p25{width: 25% !important;}.w-p26{width: 26% !important;}.w-p27{width: 27% !important;}.w-p28{width: 28% !important;}.w-p29{width: 29% !important;}.w-p30{width: 30% !important;}.w-p31{width: 31% !important;}.w-p32{width: 32% !important;}.w-p33{width: 33% !important;}.w-p34{width: 34% !important;}.w-p35{width: 35% !important;}.w-p36{width: 36% !important;}.w-p37{width: 37% !important;}.w-p38{width: 38% !important;}.w-p39{width: 39% !important;}.w-p40{width: 40% !important;}.w-p41{width: 41% !important;}.w-p42{width: 42% !important;}.w-p43{width: 43% !important;}.w-p44{width: 44% !important;}.w-p45{width: 45% !important;}.w-p46{width: 46% !important;}.w-p47{width: 47% !important;}.w-p48{width: 48% !important;}.w-p49{width: 49% !important;}.w-p50{width: 50% !important;}.w-p51{width: 51% !important;}.w-p52{width: 52% !important;}.w-p53{width: 53% !important;}.w-p54{width: 54% !important;}.w-p55{width: 55% !important;}.w-p56{width: 56% !important;}.w-p57{width: 57% !important;}.w-p58{width: 58% !important;}.w-p59{width: 59% !important;}.w-p60{width: 60% !important;}.w-p61{width: 61% !important;}.w-p62{width: 62% !important;}.w-p63{width: 63% !important;}.w-p64{width: 64% !important;}.w-p65{width: 65% !important;}.w-p66{width: 66% !important;}.w-p67{width: 67% !important;}.w-p68{width: 68% !important;}.w-p69{width: 69% !important;}.w-p70{width: 70% !important;}.w-p71{width: 71% !important;}.w-p72{width: 72% !important;}.w-p73{width: 73% !important;}.w-p74{width: 74% !important;}.w-p75{width: 75% !important;}.w-p76{width: 76% !important;}.w-p77{width: 77% !important;}.w-p78{width: 78% !important;}.w-p79{width: 79% !important;}.w-p80{width: 80% !important;}.w-p81{width: 81% !important;}.w-p82{width: 82% !important;}.w-p83{width: 83% !important;}.w-p84{width: 84% !important;}.w-p85{width: 85% !important;}.w-p86{width: 86% !important;}.w-p87{width: 87% !important;}.w-p88{width: 88% !important;}.w-p89{width: 89% !important;}.w-p90{width: 90% !important;}.w-p91{width: 91% !important;}.w-p92{width: 92% !important;}.w-p93{width: 93% !important;}.w-p94{width: 94% !important;}.w-p95{width: 95% !important;}.w-p96{width: 96% !important;}.w-p97{width: 97% !important;}.w-p98{width: 98% !important;}.w-p99{width: 99% !important;}.w-p100{width: 100% !important;}
+/* Height in percentage  */
+.h-p1{height: 1% !important;}.h-p2{height: 2% !important;}.h-p3{height: 3% !important;}.h-p4{height: 4% !important;}.h-p5{height: 5% !important;}.h-p6{height: 6% !important;}.h-p7{height: 7% !important;}.h-p8{height: 8% !important;}.h-p9{height: 9% !important;}.h-p10{height: 10% !important;}.h-p11{height: 11% !important;}.h-p12{height: 12% !important;}.h-p13{height: 13% !important;}.h-p14{height: 14% !important;}.h-p15{height: 15% !important;}.h-p16{height: 16% !important;}.h-p17{height: 17% !important;}.h-p18{height: 18% !important;}.h-p19{height: 19% !important;}.h-p20{height: 20% !important;}.h-p21{height: 21% !important;}.h-p22{height: 22% !important;}.h-p23{height: 23% !important;}.h-p24{height: 24% !important;}.h-p25{height: 25% !important;}.h-p26{height: 26% !important;}.h-p27{height: 27% !important;}.h-p28{height: 28% !important;}.h-p29{height: 29% !important;}.h-p30{height: 30% !important;}.h-p31{height: 31% !important;}.h-p32{height: 32% !important;}.h-p33{height: 33% !important;}.h-p34{height: 34% !important;}.h-p35{height: 35% !important;}.h-p36{height: 36% !important;}.h-p37{height: 37% !important;}.h-p38{height: 38% !important;}.h-p39{height: 39% !important;}.h-p40{height: 40% !important;}.h-p41{height: 41% !important;}.h-p42{height: 42% !important;}.h-p43{height: 43% !important;}.h-p44{height: 44% !important;}.h-p45{height: 45% !important;}.h-p46{height: 46% !important;}.h-p47{height: 47% !important;}.h-p48{height: 48% !important;}.h-p49{height: 49% !important;}.h-p50{height: 50% !important;}.h-p51{height: 51% !important;}.h-p52{height: 52% !important;}.h-p53{height: 53% !important;}.h-p54{height: 54% !important;}.h-p55{height: 55% !important;}.h-p56{height: 56% !important;}.h-p57{height: 57% !important;}.h-p58{height: 58% !important;}.h-p59{height: 59% !important;}.h-p60{height: 60% !important;}.h-p61{height: 61% !important;}.h-p62{height: 62% !important;}.h-p63{height: 63% !important;}.h-p64{height: 64% !important;}.h-p65{height: 65% !important;}.h-p66{height: 66% !important;}.h-p67{height: 67% !important;}.h-p68{height: 68% !important;}.h-p69{height: 69% !important;}.h-p70{height: 70% !important;}.h-p71{height: 71% !important;}.h-p72{height: 72% !important;}.h-p73{height: 73% !important;}.h-p74{height: 74% !important;}.h-p75{height: 75% !important;}.h-p76{height: 76% !important;}.h-p77{height: 77% !important;}.h-p78{height: 78% !important;}.h-p79{height: 79% !important;}.h-p80{height: 80% !important;}.h-p81{height: 81% !important;}.h-p82{height: 82% !important;}.h-p83{height: 83% !important;}.h-p84{height: 84% !important;}.h-p85{height: 85% !important;}.h-p86{height: 86% !important;}.h-p87{height: 87% !important;}.h-p88{height: 88% !important;}.h-p89{height: 89% !important;}.h-p90{height: 90% !important;}.h-p91{height: 91% !important;}.h-p92{height: 92% !important;}.h-p93{height: 93% !important;}.h-p94{height: 94% !important;}.h-p95{height: 95% !important;}.h-p96{height: 96% !important;}.h-p97{height: 97% !important;}.h-p98{height: 98% !important;}.h-p99{height: 99% !important;}.h-p100{height: 100% !important;}
+/* Height in pixels  */
+.h-0p{height: 0px !important;}.h-5p{height: 5px !important;}.h-10p{height: 10px !important;}.h-15p{height: 15px !important;}.h-20p{height: 20px !important;}.h-25p{height: 25px !important;}.h-30p{height: 30px !important;}.h-35p{height: 35px !important;}.h-40p{height: 40px !important;}.h-45p{height: 45px !important;}.h-50p{height: 50px !important;}.h-55p{height: 55px !important;}.h-60p{height: 60px !important;}.h-65p{height: 65px !important;}.h-70p{height: 70px !important;}.h-75p{height: 75px !important;}.h-80p{height: 80px !important;}.h-85p{height: 85px !important;}.h-90p{height: 90px !important;}.h-95p{height: 95px !important;}.h-100p{height: 100px !important;}.h-105p{height: 105px !important;}.h-110p{height: 110px !important;}.h-115p{height: 115px !important;}.h-120p{height: 120px !important;}.h-125p{height: 125px !important;}.h-130p{height: 130px !important;}.h-135p{height: 135px !important;}.h-140p{height: 140px !important;}.h-145p{height: 145px !important;}.h-150p{height: 150px !important;}.h-155p{height: 155px !important;}.h-160p{height: 160px !important;}.h-165p{height: 165px !important;}.h-170p{height: 170px !important;}.h-175p{height: 175px !important;}.h-180p{height: 180px !important;}.h-185p{height: 185px !important;}.h-190p{height: 190px !important;}.h-195p{height: 195px !important;}.h-200p{height: 200px !important;}.h-205p{height: 205px !important;}.h-210p{height: 210px !important;}.h-215p{height: 215px !important;}.h-220p{height: 220px !important;}.h-225p{height: 225px !important;}.h-230p{height: 230px !important;}.h-235p{height: 235px !important;}.h-240p{height: 240px !important;}.h-245p{height: 245px !important;}.h-250p{height: 250px !important;}.h-255p{height: 255px !important;}.h-260p{height: 260px !important;}.h-265p{height: 265px !important;}.h-270p{height: 270px !important;}.h-275p{height: 275px !important;}.h-280p{height: 280px !important;}.h-285p{height: 285px !important;}.h-290p{height: 290px !important;}.h-295p{height: 295px !important;}.h-300p{height: 300px !important;}.h-305p{height: 305px !important;}.h-310p{height: 310px !important;}.h-315p{height: 315px !important;}.h-320p{height: 320px !important;}.h-325p{height: 325px !important;}.h-330p{height: 330px !important;}.h-335p{height: 335px !important;}.h-340p{height: 340px !important;}.h-345p{height: 345px !important;}.h-350p{height: 350px !important;}.h-355p{height: 355px !important;}.h-360p{height: 360px !important;}.h-365p{height: 365px !important;}.h-370p{height: 370px !important;}.h-375p{height: 375px !important;}.h-380p{height: 380px !important;}.h-385p{height: 385px !important;}.h-390p{height: 390px !important;}.h-395p{height: 395px !important;}.h-400p{height: 400px !important;}.h-405p{height: 405px !important;}.h-410p{height: 410px !important;}.h-415p{height: 415px !important;}.h-420p{height: 420px !important;}.h-425p{height: 425px !important;}.h-430p{height: 430px !important;}.h-435p{height: 435px !important;}.h-440p{height: 440px !important;}.h-445p{height: 445px !important;}.h-450p{height: 450px !important;}.h-455p{height: 455px !important;}.h-460p{height: 460px !important;}.h-465p{height: 465px !important;}.h-470p{height: 470px !important;}.h-475p{height: 475px !important;}.h-480p{height: 480px !important;}.h-485p{height: 485px !important;}.h-490p{height: 490px !important;}.h-495p{height: 495px !important;}.h-500p{height: 500px !important;}
