@@ -204,6 +204,9 @@
       })
       sidebar_text = `<ul class="nav">`+sidebar_text+`</ul>`;
       $('#sidebar').html(sidebar_text);      
+      $('[data-toggle="offcanvas"]').on("click", function() {
+        $('.sidebar-offcanvas').toggleClass('active')
+      });
     }
   </script>
 
