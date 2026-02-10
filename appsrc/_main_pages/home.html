@@ -169,7 +169,7 @@
         if(Object.keys(sidebarsubitems).length>1){
           $.each(sidebarsubitems, (kk,vv)=>{
             sub_menu_text+=`<li class="nav-item"> 
-              <a class="nav-link sidebar_sub_active_class_divs pointer" onclick="liri_skydash_create_menu_sidebar_select('`+_vc(v['id'])+`', '`+_vc(vv['id'])+`')"
+              <a class="nav-link sidebar_sub_active_class_divs pointer" onclick="liri_skydash_create_menu_sidebar_select('`+_vc(v['id'])+`', '`+_vc(vv['id'])+`'); $('#sidebar').removeClass('active');"
                 data-sidebarmainid="`+_vc(v['id'])+`" data-sidebarsubid="`+_vc(vv['id'])+`">
                 `+_vc(vv['title'])+`
               </a>
@@ -193,7 +193,7 @@
           var vv = sidebarsubitems[Object.keys(sidebarsubitems)[0]];
           sub_menu_text = `
           <li class="nav-item sidebar_sub_active_class_divs_main" data-sidebarmainid="`+_vc(v['id'])+`">
-            <a class="nav-link pointer" onclick="liri_skydash_create_menu_sidebar_select('`+_vc(v['id'])+`', '`+_vc(vv['id'])+`')">
+            <a class="nav-link pointer" onclick="liri_skydash_create_menu_sidebar_select('`+_vc(v['id'])+`', '`+_vc(vv['id'])+`'); $('#sidebar').removeClass('active');">
               <i class="menu-icon `+_vc(v['icon'])+`"></i>
               <span class="menu-title">`+_vc(v['title'])+`</span>
             </a>
