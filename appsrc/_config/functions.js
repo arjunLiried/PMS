@@ -206,7 +206,7 @@ export const checkLoginAndGetUserInfo = async (req, conn)=>{
   if(!usercookie){ return false;}
   if(Object.keys(usercookie).length!=12){ return false}
   try {
-    var sql = "SELECT a.id, a.name, a.address, a.email, a.pass, a.phone, a.permid, a.jdate AS joiningdate, b.perm FROM user as a, perm as b WHERE a.del=0 AND b.del=0 AND a.permid=b.id AND a.status='Active' AND a.id = ? AND a.email = ? AND a.pass = ?  ";
+    var sql = "SELECT a.id, a.name, a.address, a.email, a.pass, a.phone, a.permid, a.jdate AS joiningdate, b.perm FROM user as a, user_permission_group as b WHERE a.del=0 AND b.del=0 AND a.permid=b.id AND a.status='Active' AND a.id = ? AND a.email = ? AND a.pass = ?  ";
     var values = [usercookie[1], usercookie[2], usercookie[3]];    
     const [rows] = await conn.query(sql, values);
     if(rows.length == 0){  return false; }

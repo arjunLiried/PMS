@@ -4,6 +4,110 @@ import path from "path"
 import * as functions from "../_config/functions.js"
 dotenv.config();
 
+
+// ------------------------------------------------------------------------------
+// Get menu list
+// ------------------------------------------------------------------------------
+function get_liri_skydash_main_menu(){
+  return {
+    "nav_main_menu_main_selected": "9500",
+    "nav_main_menu_sub_selected": "1000",
+    "search": "",
+    "main_title": "OEN Project Management",
+    "right_logo_url_wide": "images/logo_right_top_wide.svg",
+    "left_logo_url_wide": "images/logo_left_top_wide.svg",
+    "left_logo_url_small": "images/logo_left_top_small.svg",
+    "logout_onclick": "$(this).load('/userlogin/logout')",
+    "menu_items": [
+      {
+        "id": 7000,
+        "title": "Dashboard",
+        "icon": "fas fa-chart-pie",
+        "items": {
+          "1": {
+              "id": 1000,
+              "permid": [1],
+              "title": "My Dashboard",
+              "top-title": "My Dashboard",
+              "url": "pages/dashboard/search/form",
+              "search": ""
+          },
+            "2": {
+              "id": 2000,
+              "permid": [2],
+              "title": "Monthly Report",
+              "top-title": "Monthly Report",
+              "url": "pages/dashboard/search/form",
+              "search": "redirectfrom=summary"
+          },
+          "3": {
+              "id": 3000,
+              "permid": [3],
+              "title": "Assignments",
+              "top-title": "Summary - Assignments",
+              "url": "pages/dashboard/search/form",
+              "search": ""
+          },
+          "4": {
+              "id": 4000,
+              "permid": [4],
+              "title": "Maintenance",
+              "top-title": "Summary - Maintenance",
+              "url": "pages/dashboard/search/form",
+              "search": ""
+          },
+        }
+      },
+      {
+        "id": 9000,
+        "title": "Settings",
+        "icon": "fas fa-gear",
+        "items": {
+          "1": {
+              "id": 1000,
+              "permid": [49, 50, 51, 52],
+              "title": "Activity",
+              "top-title": "Settings - Activity",
+              "url": "pages/settings/activity/search/form",
+              "search": ""
+          },
+          "2": {
+              "id": 2000,
+              "permid": [57, 58, 59, 60],
+              "title": "Users",
+              "top-title": "Settings - Users",
+              "url": "pages/settings/user/search/form",
+              "search": ""
+          },
+          "3": {
+              "id": 3000,
+              "permid": [53, 54, 55, 56],
+              "title": "Permission",
+              "top-title": "Settings - Permission",
+              "url": "pages/settings/user_permission_group/search/form",
+              "search": ""
+          },
+        }
+      },
+      {
+        "id": 9500,
+        "title": "My Profile",
+        "icon": "fas fa-user",
+        "items": {
+          "1": {
+              "id": 1000,
+              "permid": [0],
+              "title": "Profile",
+              "top-title": "User - Profile",
+              "url": "pages/settings/user_profile/profile/view",
+              "search": ""
+          },
+        }
+      },
+    ]
+  };
+}
+
 // ------------------------------------------------------------------------------
 // Get list of items
 // ------------------------------------------------------------------------------
@@ -18,8 +122,6 @@ export const createMenu = async (req, res) => {
     return functions.dynamic_page_db_error_message(res); 
   }
 
-  // console.log(loginuserinfo)
-
   const userx = {
     "signedin": true,
     "name": loginuserinfo.name,
@@ -27,15 +129,17 @@ export const createMenu = async (req, res) => {
     "permissions": loginuserinfo.perm,
   }
 
-    const html = `
-      <script>
-        liri_skydash_user_info = `+JSON.stringify(userx)+`;
-        liri_skydash_create_menu();
-      </script>
-    `;
+  var menu_items = get_liri_skydash_main_menu();
+  const html = `
+    <script>
+      liri_skydash_main_menu = `+JSON.stringify(menu_items, null, 2)+`;
+      liri_skydash_user_info = `+JSON.stringify(userx)+`;
+      liri_skydash_create_menu();
+    </script>
+  `;
 
-    if (typeof conn !== 'undefined') { functions.closeDB(conn); }
-    res.status(200).send(html);
+  if (typeof conn !== 'undefined') { functions.closeDB(conn); }
+  res.status(200).send(html);
 }
 
 
@@ -143,14 +247,9 @@ export const LoginAction = async (req, res) => {
     }
     if (typeof conn !== 'undefined') { functions.closeDB(conn); }
     return loginpageErrorMsg(res, "Unable to set cookie.");
-
   } catch (error) {
-    console.log(error)
-
     if (typeof conn !== 'undefined') { functions.closeDB(conn); }
-    res.status(500).json({ success: false, message: "Server Error: " + error.message});
-    return false;
-
+    return res.status(500).json({ success: false, message: "Server Error: " + error.message});
   }
 }
 
@@ -172,3 +271,19 @@ export const LogoutAction = async (req, res) => {
   res.status(200).json("Unable to clear cookie.<script>setTimeout(function() { location.reload();}, 2000); </script>");
 }
 
+// ------------------------------------------------------------------------------
+// Login Page HTML
+// ------------------------------------------------------------------------------
+
+function getLoginPageHtml(){
+  return ``;
+}
+
+// ------------------------------------------------------------------------------
+// Home Page HTML
+// ------------------------------------------------------------------------------
+
+
+function getHomePageHtml(){
+  return ``;
+}
