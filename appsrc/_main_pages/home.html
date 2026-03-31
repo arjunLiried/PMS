@@ -2,48 +2,39 @@
 <html lang="en">
 
 <head>
-  <!-- Required meta tags -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <title>NODE JS SAMPLE PROJECT NAME</title>
-  <!-- plugins:css -->
+
+  <link rel="stylesheet" href="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/assets/vendors/css/vendor.bundle.base.css">
+  <link rel="stylesheet" href="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/assets/vendors/font-awesome/css/font-awesome.min.css">
+   <link rel="stylesheet" href="https://storage.googleapis.com/repository.liried.com/library/cssjs/bootstrap-select-forboostrap-5/bootstrap-select.min.css">
+  <link rel="stylesheet" href="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/assets/vendors/datatables.net-bs5/dataTables.bootstrap5.css">
+  <link rel="stylesheet" href="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/assets/js/select.dataTables.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"/>
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+
+  <script src="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/assets/js/jquery-3.7.1.min.js" type="text/javascript"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/sticky-table-headers/0.1.24/js/jquery.stickytableheaders.min.js"></script>
+  <script src="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/js/liri_form_lbs5.js?v=4" type="text/javascript"></script>
+  <script src="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/js/liri_table_2.js" type="text/javascript"></script>
+  <script src="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/js/xlsx.full.min.js" type="text/javascript"></script>
+  <script src="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/js/jquery.serialize-object.min.js" type="text/javascript"></script>
+  <script src="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/js/liri_calendar_1.min.js" type="text/javascript"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" type="text/javascript"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+
   <link rel="stylesheet" href="assets/vendors/feather/feather.css">
   <link rel="stylesheet" href="assets/vendors/ti-icons/css/themify-icons.css">
-  <link rel="stylesheet" href="assets/vendors/css/vendor.bundle.base.css">
-  <link rel="stylesheet" href="assets/vendors/font-awesome/css/font-awesome.min.css">
-  <!-- endinject -->
-  <!-- Plugin css for this page -->
-  <!-- <link rel="stylesheet" href="assets/vendors/datatables.net-bs4/dataTables.bootstrap4.css"> -->
-   <link rel="stylesheet" href="https://storage.googleapis.com/repository.liried.com/library/cssjs/bootstrap-select-forboostrap-5/bootstrap-select.min.css">
-  <link rel="stylesheet" href="assets/vendors/datatables.net-bs5/dataTables.bootstrap5.css">
-  <link rel="stylesheet" href="assets/vendors/ti-icons/css/themify-icons.css">
-  <link rel="stylesheet" type="text/css" href="assets/js/select.dataTables.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"/>
-  <!-- End plugin css for this page -->
-  <!-- inject:css -->
-  <link rel="stylesheet" href="assets/css/vertical-layout-light/style.css?v=2">
+  <link rel="stylesheet" href="assets/css/vertical-layout-light/style.css">
   <link rel="stylesheet" href="css/style.css">
-  <!-- endinject -->
-  <link rel="shortcut icon" href="images/newimage.png" />
-
-  <script src="assets/js/jquery-3.7.1.min.js" type="text/javascript"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/sticky-table-headers/0.1.24/js/jquery.stickytableheaders.min.js" integrity="sha512-Y4nnCsylqqK1jfmGLzXdbp1f8bp/FRHUUw1DH5nQU4FZjqkZcm0jshuOjDmmcU2iE0+uhm7bTXAHGeTi1yxfeQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-  <script src="js/liri_skydash.js?v=2" type="text/javascript"></script>
-  <script src="js/liri_form_lbs5.js?v=4" type="text/javascript"></script>
-  <script src="js/liri_table_2.js" type="text/javascript"></script>
-  <script src="js/xlsx.full.min.js" type="text/javascript"></script>
-  <script src="js/jquery.serialize-object.min.js" type="text/javascript"></script>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js" type="text/javascript"></script>
-  <script src="js/liri_calendar_1.min.js" type="text/javascript"></script>
-
-
-
-
-<link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
-<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
-
+  
+  <title>NODE JS SAMPLE PROJECT NAME</title>
+  <link rel="shortcut icon" href="favicon.ico" />
 
   <script>
+    var liri_skydash_main_menu = {};
     function activate_tooltip(){
       const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
       const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl));
@@ -68,6 +59,10 @@
 
     function liri_skydash_check_permission(user_info, permission){
       if(_vc(user_info['permissions']) && _vc(user_info['signedin'])){}else{ return false;}
+
+      if (permission === 0 || permission === "0") return true;
+      if (Array.isArray(permission) && permission.map(String).includes("0")) return true;
+
       var user_permissions = user_info['permissions'].map(String);
       if(Array.isArray(permission)){
         var permission = permission.map(String);
@@ -89,7 +84,7 @@
       liri_skydash_create_menu_sidebar();
       liri_skydash_create_footer();
       let params = new URLSearchParams(window.location.search);
-      var menu_mainid = 7000; var menu_subid = 1000;
+      var menu_mainid = 9500; var menu_subid = 1000;
       if (params.has("menu_mainid")) {
         if(params.get("menu_mainid")!=""){ var menu_mainid = params.get("menu_mainid");}
         params.delete("menu_mainid");
@@ -208,12 +203,75 @@
         $('.sidebar-offcanvas').toggleClass('active')
       });
     }
+
+
+    function liri_skydash_combine_relative_url(path, queryString) {
+      return queryString ? `${path}?${queryString}` : path;
+    }
+
+    function liri_skydash_footer_copyright_text(){
+      return `Copyright © `+new Date().getFullYear()+`. All rights reserved.`;
+    }
+
+    function liri_skydash_create_footer(){
+      $('#liri_skydash_divid_footer').html(`
+        <div class="d-sm-flex justify-content-center justify-content-sm-between">
+                <span class="text-muted text-center text-sm-left d-block d-sm-inline-block">`+liri_skydash_footer_copyright_text()+`</span>
+                <span class="text-muted float-none float-sm-right d-block mt-1 mt-sm-0 text-center ">Maintained By <a href="https://liried.com" target="_blank" class="text-decoration-none">Liried Tech Private Limited</a></span>
+              </div>`);
+    }
+
+    function liri_skydash_create_menu_top(){      
+      var top_nav_text = `
+      <div class="text-center navbar-brand-wrapper d-flex align-items-center justify-content-start">
+        <a class="navbar-brand brand-logo" href="/"><img src="`+_vc(liri_skydash_main_menu['left_logo_url_wide'])+`" class="me-2"
+            alt="logo" /></a>
+        <a class="navbar-brand brand-logo-mini" href="/"><img src="`+_vc(liri_skydash_main_menu['left_logo_url_small'])+`"
+            alt="logo" /></a>
+      </div>
+      <div class="navbar-menu-wrapper d-flex align-items-center justify-content-end">
+        <button class="navbar-toggler navbar-toggler align-self-center" type="button" data-toggle="minimize">
+          <span class="icon-menu"></span>
+        </button>
+        <ul class="navbar-nav mr-lg-2">
+          <li class="nav-item nav-search d-none d-lg-block">
+            <div class="h4 my-0 fw-bold" style="color: #212529;" id="liri_skydash_divid_top_nav_title"></div>
+          </li>
+        </ul>
+        <ul class="navbar-nav navbar-nav-right">
+        <li class="nav-item d-none d-md-block me-3">
+            <img src="` + _vc(liri_skydash_main_menu['right_logo_url_wide'] ) + `" alt="Wide Logo" class="img-fluid"  style="max-width: 180px; height: 30px;" />
+          </li>
+          <li class="nav-item nav-profile dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" id="profileDropdown">
+              <i class="fas fa-user-circle h4 m-0"></i>
+            </a>
+            <div class="dropdown-menu dropdown-menu-right navbar-dropdown" aria-labelledby="profileDropdown">
+              <a class="dropdown-item" onclick="`+_vc(liri_skydash_main_menu['logout_onclick'])+`">
+                <i class="ti-power-off text-primary"></i>
+                Logout
+              </a>         
+            </div>
+          </li>
+        </ul>
+        <button class="navbar-toggler navbar-toggler-right d-lg-none align-self-center" type="button"
+          data-toggle="offcanvas">
+          <span class="icon-menu"></span>
+        </button>
+      </div>
+      `;
+      $('#liri_skydash_divid_top_nav').html(top_nav_text);
+      const body=$('body')
+      $('[data-toggle="minimize"]').on("click", function() {
+        if ((body.hasClass('sidebar-toggle-display')) || (body.hasClass('sidebar-absolute'))) {
+          body.toggleClass('sidebar-hidden');
+        } else {
+          body.toggleClass('sidebar-icon-only');
+        }
+      });
+    }
   </script>
-
-
-
 </head>
-
 <body>
   <div class="container-scroller">
     <nav class="navbar col-lg-12 col-12 p-0 fixed-top d-flex flex-row" id="liri_skydash_divid_top_nav"></nav>
@@ -230,7 +288,7 @@
   <script>
   $(document).ready(function() {
     $('#sidebar').load('/createmenu');
-      function boostrap_select_activate(context) {
+    function boostrap_select_activate(context) {
       $(context).find('select').each(function () {
         if(!$(this).hasClass('no_bs_select')){
           if (!$(this).data('selectpicker')) {
@@ -266,11 +324,11 @@
   
   </script>
   <!-- plugins:js -->
-  <script src="assets/vendors/js/vendor.bundle.base.js"></script>
-  <script src="assets/js/off-canvas.js"></script>
-  <script src="assets/js/hoverable-collapse.js"></script>
-  <script src="assets/js/template.js"></script>
-  <script src="assets/js/jquery.cookie.js" type="text/javascript"></script>
+  <script src="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/assets/vendors/js/vendor.bundle.base.js"></script>
+  <script src="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/assets/js/off-canvas.js"></script>
+  <script src="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/assets/js/hoverable-collapse.js"></script>
+  <script src="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/assets/js/template.js"></script>
+  <script src="https://storage.googleapis.com/repository.liried.com/library/node/skydash_2026_03_31/assets/js/jquery.cookie.js" type="text/javascript"></script>
   <script src="https://storage.googleapis.com/repository.liried.com/library/cssjs/bootstrap-select-forboostrap-5/bootstrap-select.min.js" type="text/javascript"></script>
 </body>
 
