@@ -222,6 +222,12 @@
     }
 
     function liri_skydash_create_menu_top(){      
+      var top_right_wide_logo ='';
+      if(_vc(liri_skydash_main_menu['right_logo_url_wide'] )){
+        top_right_wide_logo = `<li class="nav-item d-none d-sm-block me-3">
+            <img src="` + _vc(liri_skydash_main_menu['right_logo_url_wide'] ) + `" alt="Wide Logo" class="img-fluid d-none d-sm-block"  style="max-width: 180px; height: 30px;" />
+          </li>`;
+      }
       var top_nav_text = `
       <div class="text-center navbar-brand-wrapper d-flex align-items-center justify-content-start">
         <a class="navbar-brand brand-logo" href="/"><img src="`+_vc(liri_skydash_main_menu['left_logo_url_wide'])+`" class="me-2"
@@ -239,9 +245,7 @@
           </li>
         </ul>
         <ul class="navbar-nav navbar-nav-right">
-        <li class="nav-item d-none d-sm-block me-3">
-            <img src="` + _vc(liri_skydash_main_menu['right_logo_url_wide'] ) + `" alt="Wide Logo" class="img-fluid d-none d-sm-block"  style="max-width: 180px; height: 30px;" />
-          </li>
+          `+top_right_wide_logo+`
           <li class="nav-item nav-profile dropdown">
             <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" id="profileDropdown">
               <i class="fas fa-user-circle h4 m-0"></i>

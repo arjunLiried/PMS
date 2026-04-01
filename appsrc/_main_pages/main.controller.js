@@ -14,7 +14,7 @@ function get_liri_skydash_main_menu(){
     "nav_main_menu_sub_selected": "1000",
     "search": "",
     "main_title": "OEN Project Management",
-    "right_logo_url_wide": "images/logo_right_top_wide.svg",
+    "right_logo_url_wide": "images/logo_right_top_wide.svg",  // Optional
     "left_logo_url_wide": "images/logo_left_top_wide.svg",
     "left_logo_url_small": "images/logo_left_top_small.svg",
     "logout_onclick": "$(this).load('/userlogin/logout')",
