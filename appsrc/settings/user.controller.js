@@ -9,6 +9,10 @@ dotenv.config();
 // Search Top - Form
 // ------------------------------------------------------------------------------
 
+const current_page_search_formid = 2;
+const current_page_search_fn = "lbs5_search("+current_page_search_formid+", 1)";
+const current_page_search_back_fn = "lbs5_search_item_back("+current_page_search_formid+")";
+
 export const SearchForm = async (req, res) => {
   var getdata = req.query;
   try {
@@ -39,14 +43,14 @@ export const SearchForm = async (req, res) => {
       "modal": false,
       "modal-dialog-class": "",
       "modal-content-class": "",
-      "div-id": "search_form_div_1",
-      "form-id": 1,
+      "div-id": "search_form_div_"+current_page_search_formid,
+      "form-id": current_page_search_formid,
       "form-attr": { "action": "pages/settings/user/search/result", "class": "row" },
       "title": { "tag": "", "html": "", "attr": [] },
       "sub-title": { "tag": "", "html": "", "attr": [] },
       "back-btn": { 
-        "tag": "button", "attr": { "class": "btn btn-outline-dark btn-sm mt-3", "onclick": "lbs5_search_item_back(1)" },
-        "html": '<i class="fas fa-arrow-left"></i> Back'
+        "tag": "button", "attr": { "class": "btn btn-light btn-sm mb-2 mt-1", "onclick": current_page_search_back_fn },
+        "html": '<i class="fas fa-arrow-left"></i> Back To Users List'
       },
       "items": [
         {
@@ -54,7 +58,7 @@ export const SearchForm = async (req, res) => {
           "inner-attr": { "class": "input-group input-group-sm" },
           "items": {
             "1": { "tag": "", "html": "Search", "attr": { "class": "small input-group-text" } },
-            "2": { "tag": "input", "attr": { "type": "text", "name": "search", "placeholder": "Enter search key..", "class": "form-control form-control-sm", "onchange": "lbs5_search(1,1)" } }
+            "2": { "tag": "input", "attr": { "type": "text", "name": "search", "placeholder": "Enter search key..", "class": "form-control form-control-sm", "onchange": current_page_search_fn } }
           }
         },
         {
@@ -62,7 +66,7 @@ export const SearchForm = async (req, res) => {
           "inner-attr": { "class": "input-group input-group-sm" },
           "items": {
             "1": { "tag": "", "html": "Permission", "attr": { "class": "small input-group-text" } },
-            "2": { "tag": "select", "attr": { "class": "form-select form-select-sm selectpicker_form_search", "onchange": "lbs5_search(1,1)", "name": "user_permission_group_id" ,"multiple":"multiple"}, "option": user_permission_group_list }
+            "2": { "tag": "select", "attr": { "class": "form-select form-select-sm selectpicker_form_search", "onchange": current_page_search_fn, "name": "user_permission_group_id" ,"multiple":"multiple"}, "option": user_permission_group_list }
           }
         },
         {
@@ -70,7 +74,7 @@ export const SearchForm = async (req, res) => {
           "inner-attr": { "class": "input-group input-group-sm" },
           "items": {
             "1": { "tag": "", "html": "Status", "attr": { "class": "small input-group-text" } },
-            "2": { "tag": "select", "attr": { "class": "form-select form-select-sm selectpicker_form_search", "onchange": "lbs5_search(1,1)", "name": "status" }, "option": status_list }
+            "2": { "tag": "select", "attr": { "class": "form-select form-select-sm selectpicker_form_search", "onchange": current_page_search_fn, "name": "status" }, "option": status_list }
           }
         },
         {
@@ -78,7 +82,7 @@ export const SearchForm = async (req, res) => {
         "inner-attr": { "class": "input-group input-group-sm" },
         "items": {
           "1": { "tag": "", "html": "Items Per Page", "attr": { "class": "small input-group-text" } },
-          "2": { "tag": "select", "attr": { "class": "form-select form-select-sm selectpicker_form_search", "onchange": "lbs5_search(1,1)", "name": "items_per_page" }, "option": functions.getitem_per_page_list() }
+          "2": { "tag": "select", "attr": { "class": "form-select form-select-sm selectpicker_form_search", "onchange": current_page_search_fn, "name": "items_per_page" }, "option": functions.getitem_per_page_list() }
         }
       },
 
@@ -86,7 +90,7 @@ export const SearchForm = async (req, res) => {
           "outer-attr": { "class": "col-12 mb-1" },
           "items": [
             create_btn,
-            { "tag": "button", "html": `<i class="fas fa-search"></i><span class="d-none d-sm-inline"> Refresh</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-outline-success me-2", "onclick": "lbs5_search(1,1)" } },
+            { "tag": "button", "html": `<i class="fas fa-search"></i><span class="d-none d-sm-inline"> Refresh</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-outline-success me-2", "onclick": current_page_search_fn } },
             { "tag": "button", "html": `<i class="fas fa-circle-xmark"></i><span class="d-none d-sm-inline"> Reset</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-outline-danger me-2", "onclick": "liri_skydash_create_menu_sidebar_select('5000', '2000')" } }
           ]
         }
@@ -94,7 +98,7 @@ export const SearchForm = async (req, res) => {
     }
     
     var html = `
-      <div id="row"><div class="col-12 px-2" id="search_form_div_1"></div></div>
+      <div id="row"><div class="col-12 px-2" id="search_form_div_`+current_page_search_formid+`"></div></div>
       <script>
       var search_form = `+JSON.stringify(search_form, null, 2)+`;
       create_lbs5_form(search_form);
@@ -156,8 +160,8 @@ export const SearchResult = async (req, res) => {
     var sql = "SELECT a.id, a.name, a.address, a.email, a.phone, b.name as perm, a.jdate, a.rdate, a.status " + sql_query;
     const [rows] = await conn.query(sql);
     
-    const main_divid = "my_data_table_1_main_item_categoryres_main";
-    const outer_divid = "my_data_table_1_main_item_categoryres_outer";
+    const main_divid = "my_data_table_"+current_page_search_formid+"_main_item_categoryres_main";
+    const outer_divid = "my_data_table_"+current_page_search_formid+"_main_item_categoryres_outer";
 
     var total_pages = 0; if(items_per_page>0){ total_pages = Math.ceil(total_no_of_items/items_per_page); }
 
@@ -168,7 +172,7 @@ export const SearchResult = async (req, res) => {
       "title-class": "h4 fw-bold col-12 text-center mt-3 mb-0",
       'outer-div': outer_divid,
       'main-div': main_divid,
-      "class": " align-middle table-sm table-hover table-bordered mb-0 rounded-top-4 overflow-hidden",
+      "class": " align-middle table-sm table-hover table-bordered mb-0 rounded-top-2 overflow-hidden",
       "hide-hide-btn": true,
       "search_form_id": 1,
       "current_page": page,
@@ -199,11 +203,12 @@ export const SearchResult = async (req, res) => {
       i++;
       var edit_btn = '';
       if(edit_permission){
-        edit_btn = `<i class="fas fa-edit pointer text-warning mx-1" onclick="create_lbs5_form_url('pages/settings/user/edit/form/`+row.id+`')"></i>`;
+        edit_btn = `<i class="fas fa-edit pointer text-warning mx-1 mb-1" onclick="create_lbs5_form_url('pages/settings/user/edit/form/`+row.id+`')"></i>`;
       }
       if(delete_permission && row.id !=1){
-        edit_btn += `<i class="fas fa-trash pointer text-danger mx-1" onclick="create_lbs5_form_url('pages/settings/user/delete/form/`+row.id+`')"></i>`;
+        edit_btn += `<i class="fas fa-trash pointer text-danger mx-1 mb-1" onclick="create_lbs5_form_url('pages/settings/user/delete/form/`+row.id+`')"></i>`;
       }
+      // edit_btn += `<i class="fas fa-eye pointer text-primary mx-1 mb-1" onclick="lbs5_search_item_load(`+current_page_search_formid+`, 'pages/settings/user_profile/profile/view')"></i>`;
 
       table_data["tbody"][i] = {
         0: { value: i, attr: { class: " text-center " } },
@@ -392,7 +397,7 @@ export const CreateAction = async (req, res) => {
     await conn.query(sql, values);
 
     if (typeof conn !== 'undefined') { functions.closeDB(conn); }
-    return res.status(201).json({  success: true,  message: "Created successfully.<script>lbs5_search(1,1)</script>"  });
+    return res.status(201).json({  success: true,  message: "Created successfully.<script>"+current_page_search_fn+"</script>"  });
   } catch (error) {
     if (typeof conn !== 'undefined') { functions.closeDB(conn); }
     return res.status(500).json({ success: false, message: "Server Error: " + error.message });
@@ -602,7 +607,7 @@ export const EditAction = async (req, res) => {
     await conn.query(sql, values);
     
     if (typeof conn !== 'undefined') { functions.closeDB(conn); }
-    return res.status(201).json({ success: true, message: "Updated successfully.<script>lbs5_search(1,1)</script>"});
+    return res.status(201).json({ success: true, message: "Updated successfully.<script>"+current_page_search_fn+"</script>"});
   } catch (error) {
     if (typeof conn !== 'undefined') { functions.closeDB(conn); }
     return res.status(500).json({ success: false, message: "Server Error: " + error.message});
@@ -697,7 +702,7 @@ export const DeleteAction = async (req, res) => {
     await conn.query(sql, values);
     
     if (typeof conn !== 'undefined') { functions.closeDB(conn); }
-    return res.status(201).json({ success: true, message: "Deleted successfully.<script>lbs5_search(1,1)</script>"});
+    return res.status(201).json({ success: true, message: "Deleted successfully.<script>"+current_page_search_fn+"</script>"});
   } catch (error) {
     if (typeof conn !== 'undefined') { functions.closeDB(conn); }
     return res.status(500).json({ success: false, message: "Server Error: " + error.message});
