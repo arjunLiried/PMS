@@ -184,7 +184,7 @@ export const SearchResult = async (req, res) => {
       if(delete_permission && row.id!=1){
         edit_btn += `<i class="fas fa-trash pointer text-danger mx-1" onclick="create_lbs5_form_url('pages/settings/user_permission_group/delete/form/`+row.id+`')"></i>`;
       }
-      edit_btn += `<i class="fas fa-eye pointer text-primary mx-1 mb-1" onclick="lbs5_search_item_load(`+current_page_search_formid+`, 'pages/settings/user/search/form')"></i>`;
+      // edit_btn += `<i class="fas fa-eye pointer text-primary mx-1 mb-1" onclick="lbs5_search_item_load(`+current_page_search_formid+`, 'pages/settings/user/search/form')"></i>`;
 
       row.perm = JSON.parse(row.perm).map(String);
       row.permlist = [];

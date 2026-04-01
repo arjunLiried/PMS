@@ -208,7 +208,7 @@ export const SearchResult = async (req, res) => {
       if(delete_permission && row.id !=1){
         edit_btn += `<i class="fas fa-trash pointer text-danger mx-1 mb-1" onclick="create_lbs5_form_url('pages/settings/user/delete/form/`+row.id+`')"></i>`;
       }
-      edit_btn += `<i class="fas fa-eye pointer text-primary mx-1 mb-1" onclick="lbs5_search_item_load(`+current_page_search_formid+`, 'pages/settings/user_profile/profile/view')"></i>`;
+      // edit_btn += `<i class="fas fa-eye pointer text-primary mx-1 mb-1" onclick="lbs5_search_item_load(`+current_page_search_formid+`, 'pages/settings/user_profile/profile/view')"></i>`;
 
       table_data["tbody"][i] = {
         0: { value: i, attr: { class: " text-center " } },
