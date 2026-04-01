@@ -9,6 +9,7 @@ dotenv.config();
 // Get menu list
 // ------------------------------------------------------------------------------
 function get_liri_skydash_main_menu(){
+  // Images and all static local files inside static folder. Change images for each project accordingly.
   return {
     "nav_main_menu_main_selected": "9500",
     "nav_main_menu_sub_selected": "1000",
