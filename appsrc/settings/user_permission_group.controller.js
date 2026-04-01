@@ -167,7 +167,7 @@ export const SearchResult = async (req, res) => {
           1: { "value": "Name", "attr": {"class": " text-center "}},
           2: { "value": "Status", "attr": {"class": " text-center "}},
           3: { "value": "Permissions", "attr": {"class": " text-center "}},
-          4: { "value": "Action", "attr": {"class": " text-center w-80p "}},
+          4: { "value": "Action", "attr": {"class": " text-center w-80p d-print-none "}},
         }
       ],
       "tbody": {}
@@ -202,7 +202,7 @@ export const SearchResult = async (req, res) => {
           1: { "value": row.name, "attr": {"class": " text-center "}},
           2: { "value": row.status, "attr": {"class": " text-center "}},
           3: { "value": row.permstring, "attr": {"class": " text-center "}},
-          4: { "value": edit_btn, "attr": {"class": " text-center "}},
+          4: { "value": edit_btn, "attr": {"class": " text-center d-print-none "}},
       }
     });	 
     var html = `

@@ -190,7 +190,7 @@ export const SearchResult = async (req, res) => {
           6: { value: "Joining Date", attr: { class: " text-center " } },
           7: { value: "Resign Date", attr: { class: " text-center " } },
           8: { value: "Status", attr: { class: " text-center " } },
-          9:{ value: "Action", attr: { class: " text-center w-80p " } },
+          9:{ value: "Action", attr: { class: " text-center w-80p d-print-none " } },
         },
       ],
       "tbody": {}
@@ -220,7 +220,7 @@ export const SearchResult = async (req, res) => {
         6: { value: row.jdate ? moment(row.jdate).format("DD/MM/YYYY"):"", attr: { class: " text-center " } },
         7: { value: row.rdate ? moment(row.rdate).format("DD/MM/YYYY"):"", attr: { class: " text-center " } },
         8: { value: row.status, attr: { class: " text-center " } },
-        9: { value: edit_btn, attr: { class: " text-center " } },
+        9: { value: edit_btn, attr: { class: " text-center d-print-none " } },
       };
     });	 
 
