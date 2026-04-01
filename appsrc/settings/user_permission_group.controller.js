@@ -31,7 +31,7 @@ export const SearchForm = async (req, res) => {
 
     var create_btn = {};
     if(functions.check_user_permission(loginuserinfo, 6)){
-      create_btn = { "tag": "button", "html": `<i class="fas fa-square-plus"></i><span class="d-none d-sm-inline"> Add permission</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-primary me-2", "onclick": "create_lbs5_form_url('pages/settings/user_permission_group/create/form')" } };
+      create_btn = { "tag": "button", "html": `<i class="fas fa-square-plus"></i><span class="d-none d-sm-inline"> Add permission</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-primary me-2 mb-2", "onclick": "create_lbs5_form_url('pages/settings/user_permission_group/create/form')" } };
     }
 
     const search_form = {
@@ -78,8 +78,9 @@ export const SearchForm = async (req, res) => {
           "outer-attr": { "class": "col-12 mb-1" },
           "items": [
             create_btn,
-            { "tag": "button", "html": `<i class="fas fa-search"></i><span class="d-none d-sm-inline"> Refresh</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-outline-success me-2", "onclick": current_page_search_fn } },
-            { "tag": "button", "html": `<i class="fas fa-circle-xmark"></i><span class="d-none d-sm-inline"> Reset</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-outline-danger me-2", "onclick": "liri_skydash_create_menu_sidebar_select('5000', '3000')" } }
+            { "tag": "button", "html": `<i class="fas fa-search"></i><span class="d-none d-sm-inline"> Refresh</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-outline-success me-2 mb-2", "onclick": current_page_search_fn } },
+            { "tag": "button", "html": `<i class="fas fa-circle-xmark"></i><span class="d-none d-sm-inline"> Reset</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-outline-danger me-2 mb-2", "onclick": "liri_skydash_create_menu_sidebar_select('5000', '3000')" } },
+            { "tag": "button", "html": `<i class="fas fa-print"></i><span class="d-none d-sm-inline"> Print</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-outline-dark me-2 mb-2", "onclick": "window.print()" } },
           ]
         }
       ]
@@ -167,7 +168,7 @@ export const SearchResult = async (req, res) => {
           1: { "value": "Name", "attr": {"class": " text-center "}},
           2: { "value": "Status", "attr": {"class": " text-center "}},
           3: { "value": "Permissions", "attr": {"class": " text-center "}},
-          4: { "value": "Action", "attr": {"class": " text-center w-80p "}},
+          4: { "value": "Action", "attr": {"class": " text-center w-80p d-print-none "}},
         }
       ],
       "tbody": {}
@@ -202,7 +203,7 @@ export const SearchResult = async (req, res) => {
           1: { "value": row.name, "attr": {"class": " text-center "}},
           2: { "value": row.status, "attr": {"class": " text-center "}},
           3: { "value": row.permstring, "attr": {"class": " text-center "}},
-          4: { "value": edit_btn, "attr": {"class": " text-center "}},
+          4: { "value": edit_btn, "attr": {"class": " text-center d-print-none "}},
       }
     });	 
     var html = `

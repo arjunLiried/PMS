@@ -34,7 +34,7 @@ export const SearchForm = async (req, res) => {
     
     var create_btn = {};
     if(functions.check_user_permission(loginuserinfo, 2)){
-      create_btn = { "tag": "button", "html": `<i class="fas fa-square-plus"></i><span class="d-none d-sm-inline"> Add User</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-primary me-2", "onclick": "create_lbs5_form_url('pages/settings/user/create/form')" } };
+      create_btn = { "tag": "button", "html": `<i class="fas fa-square-plus"></i><span class="d-none d-sm-inline"> Add User</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-primary me-2 mb-2", "onclick": "create_lbs5_form_url('pages/settings/user/create/form')" } };
     }
 
     const search_form = {
@@ -90,8 +90,9 @@ export const SearchForm = async (req, res) => {
           "outer-attr": { "class": "col-12 mb-1" },
           "items": [
             create_btn,
-            { "tag": "button", "html": `<i class="fas fa-search"></i><span class="d-none d-sm-inline"> Refresh</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-outline-success me-2", "onclick": current_page_search_fn } },
-            { "tag": "button", "html": `<i class="fas fa-circle-xmark"></i><span class="d-none d-sm-inline"> Reset</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-outline-danger me-2", "onclick": "liri_skydash_create_menu_sidebar_select('5000', '2000')" } }
+            { "tag": "button", "html": `<i class="fas fa-search"></i><span class="d-none d-sm-inline"> Refresh</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-outline-success me-2 mb-2", "onclick": current_page_search_fn } },
+            { "tag": "button", "html": `<i class="fas fa-circle-xmark"></i><span class="d-none d-sm-inline"> Reset</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-outline-danger me-2 mb-2", "onclick": "liri_skydash_create_menu_sidebar_select('5000', '2000')" } },
+            { "tag": "button", "html": `<i class="fas fa-print"></i><span class="d-none d-sm-inline"> Print</span>`, "attr": { "type": "button", "class": "btn btn-sm btn-outline-dark me-2 mb-2", "onclick": "window.print()" } },
           ]
         }
       ]
@@ -190,7 +191,7 @@ export const SearchResult = async (req, res) => {
           6: { value: "Joining Date", attr: { class: " text-center " } },
           7: { value: "Resign Date", attr: { class: " text-center " } },
           8: { value: "Status", attr: { class: " text-center " } },
-          9:{ value: "Action", attr: { class: " text-center w-80p " } },
+          9:{ value: "Action", attr: { class: " text-center w-80p d-print-none " } },
         },
       ],
       "tbody": {}
@@ -220,7 +221,7 @@ export const SearchResult = async (req, res) => {
         6: { value: row.jdate ? moment(row.jdate).format("DD/MM/YYYY"):"", attr: { class: " text-center " } },
         7: { value: row.rdate ? moment(row.rdate).format("DD/MM/YYYY"):"", attr: { class: " text-center " } },
         8: { value: row.status, attr: { class: " text-center " } },
-        9: { value: edit_btn, attr: { class: " text-center " } },
+        9: { value: edit_btn, attr: { class: " text-center d-print-none " } },
       };
     });	 
 
