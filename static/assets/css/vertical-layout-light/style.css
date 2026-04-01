@@ -21685,7 +21685,7 @@ code {
 .performance-overview-carousel .carousel-inner .item::after {
   content: "";
   width: 1px;
-  height: 60px;
+  height: 50px;
   background: #248AFD;
   position: absolute;
   right: 0;
@@ -24985,7 +24985,7 @@ dl li {
   margin-top: 100px;
 }
 .modal .modal-dialog .modal-content .modal-header {
-  padding: 25px 26px;
+  padding: 25px 20px 25px 15px;
 }
 .modal .modal-dialog .modal-content .modal-header .close {
   background: transparent;
@@ -27944,7 +27944,7 @@ table.dataTable tbody td.select-checkbox:after {
   display: block;
   margin: auto;
   width: 40%;
-  max-width: 60px;
+  max-width: 50px;
   min-width: 20px;
 }
 .lightGallery .image-tile img {
@@ -28195,8 +28195,8 @@ table.dataTable tbody td.select-checkbox:after {
 }
 .owl-carousel.full-width .owl-nav .owl-prev i:before,
 .owl-carousel.full-width .owl-nav .owl-next i:before {
-  width: 60px;
-  height: 60px;
+  width: 50px;
+  height: 50px;
   background: rgba(0, 0, 0, 0.5);
   border-radius: 100%;
   font-size: 1.875rem;
@@ -29188,14 +29188,14 @@ div.tagsinput span.tag a {
 }
 
 .page-body-wrapper {
-  min-height: calc(100vh - 60px);
+  min-height: calc(100vh - 50px);
   display: -webkit-flex;
   display: flex;
   -webkit-flex-direction: row;
   flex-direction: row;
   padding-left: 0;
   padding-right: 0;
-  padding-top: 60px;
+  padding-top: 50px;
 }
 .page-body-wrapper.full-page-wrapper {
   width: 100%;
@@ -29205,8 +29205,8 @@ div.tagsinput span.tag a {
 
 .main-panel {
   transition: width 0.25s ease, margin 0.25s ease;
-  width: calc(100% - 270px);
-  min-height: calc(100vh - 60px);
+  width: calc(100% - 245px);
+  min-height: calc(100vh - 50px);
   display: -webkit-flex;
   display: flex;
   -webkit-flex-direction: column;
@@ -29234,12 +29234,12 @@ div.tagsinput span.tag a {
 
 /* Sidebar */
 .sidebar {
-  min-height: calc(100vh - 60px);
+  min-height: calc(100vh - 50px);
   background: #fff;
   font-family: "Nunito", sans-serif;
   font-weight: 500;
   padding: 0;
-  width: 270px;
+  width: 245px;
   z-index: 11;
   transition: width 0.25s ease, background 0.25s ease;
   -webkit-transition: width 0.25s ease, background 0.25s ease;
@@ -29250,7 +29250,7 @@ div.tagsinput span.tag a {
   overflow: hidden;
   flex-wrap: nowrap;
   flex-direction: column;
-  margin-bottom: 60px;
+  margin-bottom: 50px;
 }
 .sidebar .nav .nav-item {
   -webkit-transition-duration: 0.25s;
@@ -29400,7 +29400,7 @@ div.tagsinput span.tag a {
   width: 5px;
   height: 5px;
   position: absolute;
-  margin-top: 16px;
+  margin-top: 12px;
   border-radius: 50%;
   background: #b2b2b2;
 }
@@ -29482,11 +29482,11 @@ div.tagsinput span.tag a {
 @media screen and (max-width: 991px) {
   .sidebar-offcanvas {
     position: fixed;
-    max-height: calc(100vh - 60px);
-    top: 60px;
+    max-height: calc(100vh - 50px);
+    top: 50px;
     bottom: 0;
     overflow: auto;
-    right: -270px;
+    right: -245px;
     -webkit-transition: all 0.25s ease-out;
     -o-transition: all 0.25s ease-out;
     transition: all 0.25s ease-out;
@@ -29516,8 +29516,8 @@ div.tagsinput span.tag a {
   -webkit-transition: width 0.25s ease, background 0.25s ease;
   -moz-transition: width 0.25s ease, background 0.25s ease;
   -ms-transition: width 0.25s ease, background 0.25s ease;
-  width: 270px;
-  height: 60px;
+  width: 245px;
+  height: 50px;
   padding-left: 1rem;
 }
 .sidebar-dark .navbar .navbar-brand-wrapper {
@@ -29559,8 +29559,8 @@ div.tagsinput span.tag a {
   color: #6C7383;
   padding-right: 2.375rem;
   padding-left: 2.375rem;
-  width: calc(100% - 270px);
-  height: 60px;
+  width: calc(100% - 245px);
+  height: 50px;
 }
 @media (max-width: 991px) {
   .navbar .navbar-menu-wrapper {
@@ -29774,7 +29774,7 @@ div.tagsinput span.tag a {
   .navbar .navbar-menu-wrapper .navbar-nav .nav-item.dropdown .navbar-dropdown {
     left: 20px;
     right: 20px;
-    top: 60px;
+    top: 50px;
     width: calc(100% - 40px);
   }
 }
@@ -30787,7 +30787,7 @@ div.tagsinput span.tag a {
     max-height: auto;
   }
   .sidebar-fixed .sidebar .nav {
-    max-height: calc(100vh - 60px);
+    max-height: calc(100vh - 50px);
     overflow: auto;
     position: relative;
   }
@@ -30798,7 +30798,7 @@ div.tagsinput span.tag a {
     padding-bottom: 3rem;
   }
   .sidebar-fixed .main-panel {
-    margin-left: 270px;
+    margin-left: 245px;
   }
   .sidebar-fixed.sidebar-icon-only .main-panel {
     margin-left: 70px;
@@ -30866,7 +30866,7 @@ div.tagsinput span.tag a {
   border-left: 1px solid #CED4DA;
   display: block;
   position: fixed;
-  top: 60px;
+  top: 50px;
   right: -300px;
   bottom: 0;
   width: 300px;
@@ -31186,3 +31186,10 @@ div.tagsinput span.tag a {
   }
 }
 /*# sourceMappingURL=../maps/vertical-layout-light/style.css.map */
+
+
+/* ===== GLOBAL SCALE TO 75% ===== */
+/* 1. Scale root font (affects rem-based sizing - Bootstrap safe) */
+html {
+    font-size: 85%;
+}

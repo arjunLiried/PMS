@@ -61,12 +61,12 @@ export const ProfileView = async (req, res) => {
     const outer_divid = "my_data_table_1_main_item_categoryres_outer";
 
     var table_row_attr = { class: "" };
-    var table_label_attr = { class: " text-end w-130p " };
+    var table_label_attr = { class: " text-end w-110p " };
     var table_value_attr = { class: " text-start fw-bold " };
     const table_data={
       "type": 1,
       "title": "My Profile",
-      "title-class": "h4 fw-bold col-12 text-start mt-3 pt-3 mb-3",
+      "title-class": "h4 fw-bold col-12 text-start mt-3 pt-2 mb-3",
       'outer-div': outer_divid,
       'main-div': main_divid,
       "class": " align-middle table-sm table-hover table-bordered mb-0 overflow-hidden",
@@ -87,13 +87,13 @@ export const ProfileView = async (req, res) => {
       <div class="col-12 px-3 bg-white rounded border_radius_10px">
         <div class="container-fluid">
           <div class="row" id="` + main_divid + `">
-            <div class="col-md-12 pb-3 pt-1 me-auto" style="max-width: 800px;" id="` + outer_divid + `">
+            <div class="col-md-12 pb-3 pt-0 me-auto" style="max-width: 800px;" id="` + outer_divid + `">
             </div>
           </div>
           <div class="row">
             <div class="col-md-12 pb-3 pt-1 me-auto" style="max-width: 800px;">
-              <button class="btn btn-sm btn-warning me-2 mb-2" onclick="create_lbs5_form_url('pages/settings/user_profile/change_password/form')">Change Password</button>
-              <button class="btn btn-sm btn-danger me-2 mb-2" onclick="create_lbs5_form_url('pages/settings/user_profile/reset_password/form')">Reset Password</button>
+              <button class="btn btn-sm btn-warning me-2 mb-2" onclick="create_lbs5_form_url('pages/settings/user_profile/change_password/form')"><i class="fas fa-key"></i> Change Password</button>
+              <button class="btn btn-sm btn-danger me-2 mb-2" onclick="create_lbs5_form_url('pages/settings/user_profile/reset_password/form')"><i class="fas fa-refresh"></i> Reset Password</button>
             </div>
           </div>
         </div>
