@@ -157,7 +157,7 @@ export const SearchResult = async (req, res) => {
       'main-div': main_divid,
       "class": " align-middle table-sm table-hover table-bordered mb-0 rounded-top-2 overflow-hidden",
       "hide-hide-btn": true,
-      "search_form_id": 1,
+      "search_form_id": current_page_search_formid,
       "current_page": page,
       "total_no_pages": total_pages,
       "download-xlsx": true,
